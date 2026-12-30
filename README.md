@@ -12,9 +12,21 @@ Most figures were created using Python and Jupyter notebooks. Figure 6 was creat
 ### Citation
 If you use this code or parts of it, please cite:
 
-Vorreuther, A., et al. (2023). *It takes two (seconds): Decreasing Encoding Time for Two-Choice FNIRS-BCI Communication*. ....
+Vorreuther, A., Bastian, L., Benitez Andonegui, A., Evenblij, D., Riecke, L., Lührs, M., & Sorger, B. (2023). It takes two (seconds): decreasing encoding time for two-choice functional near-infrared spectroscopy brain–computer interface communication. Neurophotonics, 10(4), 045005-045005.
 ```
-BibTex here
+@article{10.1117/1.NPh.10.4.045005,
+author = {Anna Vorreuther and Lisa Bastian and Amaia Benitez Andonegui and Danielle Evenblij and Lars Riecke and Michael L{\"u}hrs and Bettina Sorger},
+title = {{It takes two (seconds): decreasing encoding time for two-choice functional near-infrared spectroscopy brain–computer interface communication}},
+volume = {10},
+journal = {Neurophotonics},
+number = {4},
+publisher = {SPIE},
+pages = {045005},
+keywords = {motor disability, “locked-in” syndrome, brain-based communication, brain–computer interface, fNIRS, mental imagery, online data analysis, Brain, Brain-machine interfaces, Human-machine interfaces, Neuroimaging, Binary data, Education and training, Sensors, Hemodynamics, Near infrared spectroscopy, Windows},
+year = {2023},
+doi = {10.1117/1.NPh.10.4.045005},
+URL = {https://doi.org/10.1117/1.NPh.10.4.045005}
+}
 ```
 
 ### Requirements
